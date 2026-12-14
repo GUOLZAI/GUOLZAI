@@ -13,7 +13,7 @@
 
 ## 项目
 
-- [果篮子研究实验室](https://github.com/happyguo4444/TXAI)：分类、序列、图像、优化与决策的可运行实验
+- [果篮子研究实验室](https://github.com/happyguo4444/guolanzi)：分类、序列、图像、优化与决策的可运行实验
 
 ## 内容原则
 
